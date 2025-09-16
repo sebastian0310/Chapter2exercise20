@@ -12,19 +12,31 @@ using namespace std;
 
 int main()
 {
-	float gallons = 340;
-	float height = 6;
-	float length = 100;
+	double gallons;
+	double height;
+	double length;
+	double squareFt;
+	double totalFt;
+	double totalGallons;
 
-	float squareFt = height * length;
-	float totalFt = squareFt * 2;
-	float totalGallons = totalFt / gallons;
+	std::cout << "Enter the amount of gallons:";
+	std::cin >> gallons;
+	std::cout << endl;
 
-	std::cout << "Height:" << height << endl;
-	std::cout << "Length:" << length << endl;
-	std::cout << "Square ft per gallon:" << gallons << endl;
-	std::cout << "Area of fence:" << totalFt << endl;
-	std::cout << "Amount of gallons needed:" << totalGallons << endl;
+	std::cout << "Enter the height of the fence:";
+	std::cin >> height;
+	std::cout << endl;
+
+
+	std::cout << "Enter the length of the fence:";
+	std::cin >> length;
+	std::cout << endl;
+
+	squareFt = height*length;
+	totalFt = squareFt * 2;
+	totalGallons = totalFt / gallons;
+
+	std::cout << totalGallons;
 
 		return 0;
 }
